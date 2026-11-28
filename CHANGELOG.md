@@ -251,8 +251,12 @@ Based on foot 1.28.0 (foot `master`, commit `cb277178`).
   full original command line, command included, like foot
   ([foot#1622][foot-1622]; patch from foot). `spawn-terminal=[cmd]`
   keeps the original options, but runs `cmd` instead.
+* High CPU usage after an escape sequence (e.g. OSC-11) forced a
+  refresh of the margins: every following frame was fully repainted
+  ([foot#2511][foot-2511]; patch from foot).
 
 [foot-1622]: https://codeberg.org/dnkl/foot/issues/1622
+[foot-2511]: https://codeberg.org/dnkl/foot/issues/2511
 [foot-2372]: https://codeberg.org/dnkl/foot/issues/2372
 [foot-2343]: https://codeberg.org/dnkl/foot/issues/2343
 [foot-2365]: https://codeberg.org/dnkl/foot/issues/2365
