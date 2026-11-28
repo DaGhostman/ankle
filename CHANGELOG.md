@@ -254,9 +254,12 @@ Based on foot 1.28.0 (foot `master`, commit `cb277178`).
 * High CPU usage after an escape sequence (e.g. OSC-11) forced a
   refresh of the margins: every following frame was fully repainted
   ([foot#2511][foot-2511]; patch from foot).
+* Crash on an OSC-99 notification query with a long `i=` identifier
+  ([foot#2510][foot-2510]). The reply is now heap allocated.
 
 [foot-1622]: https://codeberg.org/dnkl/foot/issues/1622
 [foot-2511]: https://codeberg.org/dnkl/foot/issues/2511
+[foot-2510]: https://codeberg.org/dnkl/foot/issues/2510
 [foot-2372]: https://codeberg.org/dnkl/foot/issues/2372
 [foot-2343]: https://codeberg.org/dnkl/foot/issues/2343
 [foot-2365]: https://codeberg.org/dnkl/foot/issues/2365
