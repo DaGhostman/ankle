@@ -251,8 +251,21 @@ Based on foot 1.28.0 (foot `master`, commit `cb277178`).
   full original command line, command included, like foot
   ([foot#1622][foot-1622]; patch from foot). `spawn-terminal=[cmd]`
   keeps the original options, but runs `cmd` instead.
+* High CPU usage after an escape sequence (e.g. OSC-11) forced a
+  refresh of the margins: every following frame was fully repainted
+  ([foot#2511][foot-2511]; patch from foot).
+* Crash on an OSC-99 notification query with a long `i=` identifier
+  ([foot#2510][foot-2510]). The reply is now heap allocated.
+* Clicking a mouse button breaking `hide-when-typing`, and the
+  pointer shape not updating after a click until the pointer
+  re-entered the window ([foot#2515][foot-2515],
+  [foot#2520][foot-2520]; patch from foot).
 
 [foot-1622]: https://codeberg.org/dnkl/foot/issues/1622
+[foot-2511]: https://codeberg.org/dnkl/foot/issues/2511
+[foot-2510]: https://codeberg.org/dnkl/foot/issues/2510
+[foot-2515]: https://codeberg.org/dnkl/foot/issues/2515
+[foot-2520]: https://codeberg.org/dnkl/foot/issues/2520
 [foot-2372]: https://codeberg.org/dnkl/foot/issues/2372
 [foot-2343]: https://codeberg.org/dnkl/foot/issues/2343
 [foot-2365]: https://codeberg.org/dnkl/foot/issues/2365
